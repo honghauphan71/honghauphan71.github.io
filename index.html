@@ -1,0 +1,105 @@
+<!DOCTYPE html> 
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Hong Hau Phan - Personal Home Page</title>
+    <link rel="stylesheet" href="style.css"> 
+</head>
+<body>
+
+    <nav class="menu">
+        <div class="menu-left">
+            <a href="#about">About Me</a>
+            <a href="#classes">My Classes</a>
+            <a href="#favorite">My Favorite Sport</a>
+        </div>
+        <div class="menu-right">
+            <a href="#home">Home</a>
+            <a href="page2.html">Course</a>
+        </div>
+    </nav>
+
+    <section id="home" class="hero-section">
+        <img src="me2.jpg" alt="my photo">
+
+        <h1 class="name-on-img">Hong Hau Phan</h1>
+
+        <div class="info-box">
+            <h2 class="title-on-img">Welcome to My Personal Home Page</h2>
+
+            <form id="nameForm" class="form-on-img">
+                <input type="text" id="nameInput" placeholder="Enter your name...">
+                <button type="submit">Save</button>
+            </form>
+
+            <p id="welcomeMessage" class="welcome-on-img"></p>
+            <p id="lastVisitMessage" class="visit-on-img"></p>
+        </div>
+    </section>
+
+    <section id="about" class="content-section beige-section">
+        <div class="section-line"></div>
+        <div class="section-content">
+            <h2>About Me</h2>
+            <p>
+                My name is Hong Hau Phan. You can call me Ree, which is my nickname.
+            </p>
+            <p>
+                I am a student from Vietnam, and I am currently studying at Oakland Community College.
+                I love learning about culture and lifestyle from different countries.
+                I am interested in snowboarding, fitness, and business.
+                I enjoy learning new things, staying active, and working hard for my future.
+            </p>
+            <img src="me3.jpg" alt="my second photo" class="section-image">
+        </div>
+    </section>
+
+    <section id="classes" class="content-section white-section">
+        <div class="section-line"></div>
+        <div class="section-content">
+            <h2>My Classes</h2>
+            <table>
+                <tr>
+                    <th>Course</th>
+                    <th>Link</th>
+                </tr>
+                <tr>
+                    <td>Introduction to Engineering</td>
+                    <td><a href="page2.html#EGR">EGR</a></td>
+                </tr>
+                <tr>
+                    <td>Front-End Web Technology</td>
+                    <td><a href="page2.html#WEB">WEB</a></td>
+                </tr>
+                <tr>
+                    <td>Composition II</td>
+                    <td><a href="page2.html#COM">COM</a></td>
+                </tr>
+                <tr>
+                    <td>Basketball</td>
+                    <td><a href="page2.html#BAS">BAS</a></td>
+                </tr>
+                <tr>
+                    <td>Volleyball</td>
+                    <td><a href="page2.html#VOL">VOL</a></td>
+                </tr>
+            </table>
+        </div>
+    </section>
+
+    <section id="favorite" class="content-section beige-section">
+        <div class="section-line"></div>
+        <div class="section-content">
+            <h2>My Favorite Sport, Club, and Show</h2>
+            <ol>
+                <li>My favorite snowboarder is <a href="https://www.instagram.com/snowboard_jesus/" target="_blank">Jamil Alhassan</a></li>
+                <li>My favorite soccer club is <a href="https://www.instagram.com/mancity/" target="_blank">Manchester City</a></li>
+                <li>My favorite show is <a href="https://www.netflix.com/" target="_blank">Breaking Bad</a></li>
+            </ol>
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
